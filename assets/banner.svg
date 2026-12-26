@@ -13,6 +13,10 @@
       <stop stop-color="#eaffff"/>
       <stop offset="1" stop-color="#52e1fa"/>
     </linearGradient>
+    <linearGradient id="trail">
+      <stop stop-color="#efffff"/>
+      <stop offset="1" stop-color="#50e5ff" stop-opacity="0"/>
+    </linearGradient>
     <linearGradient id="night">
       <stop offset=".3" stop-color="#07152c"/>
       <stop offset=".69" stop-color="#07152c" stop-opacity="0"/>
@@ -30,7 +34,28 @@
     <style>
       @media (prefers-reduced-motion: no-preference) {
         .sparkle { animation: shimmer 5s ease-in-out infinite alternate; }
+        .meteor { animation: shoot 7s linear infinite; }
+        .beacon { transform-origin: 920px 25px; animation: pulse 3.5s ease-out infinite; }
+        .reflections { animation: ripple 3s ease-in-out infinite alternate; }
+        .signal { animation: sweep 3.5s ease-in-out infinite; }
         @keyframes shimmer { from { opacity: .35; } to { opacity: 1; } }
+        @keyframes shoot {
+          0% { opacity: 0; transform: translate(810px, 2px); }
+          5%, 12% { opacity: 1; }
+          19%, 100% { opacity: 0; transform: translate(605px, 96px); }
+        }
+        @keyframes pulse {
+          0% { opacity: .85; transform: scale(1); }
+          65%, 100% { opacity: 0; transform: scale(5); }
+        }
+        @keyframes ripple {
+          from { transform: translateX(-6px); opacity: .5; }
+          to { transform: translateX(6px); opacity: 1; }
+        }
+        @keyframes sweep {
+          0% { stroke-dashoffset: 14; }
+          60%, 100% { stroke-dashoffset: -60; }
+        }
       }
     </style>
   </defs>
@@ -47,6 +72,10 @@
       <path class="sparkle" d="M673 93h9m-4.5-4.5v9M745 47h6m-3-3v6M974 98h7m-3.5-3.5v7M1011 30h9m-4.5-4.5v9" stroke-width="1.6"/>
       <path d="M717 156h114m-74-7h35m120-33h126m-80-6h38" opacity=".4" stroke-width="2"/>
     </g>
+    <g class="meteor" opacity="0">
+      <path d="M0 0 88-40" stroke="url(#trail)" stroke-width="2.5"/>
+      <circle r="3" fill="#efffff"/>
+    </g>
 
     <!-- The far bank, Cairo Tower and its illuminated diamond lattice. -->
     <path fill="#1664a2" d="M503 230v-25h142v-30h30v27h19v-18h20v15h23v-30h18v23h17v-31h16v21h14v-12h9v-18h9v18h8v26h17v-14h15v-9h23v18h59v-40h17v27h19v-10h26v21h76v41Z"/>
@@ -55,6 +84,7 @@
       <path d="M904 232Q921 125 899 75H941Q919 125 936 232Z" fill="url(#lattice)"/>
       <path d="M899 75v-6h6v-9h7v-6h16v6h7v9h6v6Z"/>
       <path d="M920 55V25M899 75h42m-38-7h34m-30-7h26" stroke="#91f4ff" stroke-width="2"/>
+      <circle class="beacon" cx="920" cy="25" r="3" fill="#71e9ff" opacity="0"/>
       <circle cx="920" cy="25" r="2.5" fill="#fff"/>
     </g>
     <path fill="#0a3969" d="M562 230v-48h60v20h22v-37h14v-12h29v47h21v-27h22v26h22v-12h27v19h54v-20h7a22 22 0 0 1 44 0h10v44Zm297-64 3-19 3 19Zm-39 42v-48h-2l5-25 5 25h-2v48Zm78 0v-48h-2l5-25 5 25h-2v48Z"/>
@@ -68,7 +98,7 @@
     <path fill="url(#river)" d="M0 233h1080v55H0z"/>
     <g fill="none" stroke-linecap="round">
       <path stroke="#268ade" stroke-width="3" d="M587 245h81m18-6h43m22 8h95m-132 19h57m15-10h29m22 16h105m-44-30h80m-32 13h71m-32 17h46m-5-31h54"/>
-      <path class="sparkle" stroke="#79edff" stroke-width="2.5" d="M809 236h97m-68 5h43m-58 5h32m9 0h24m-45 6h36m-27 6h17m-29 7h28m-14 12h11m62-39h21m-12 10h10m80-9h23m-19 7h12m-370-9h34m-21 8h15"/>
+      <path class="reflections" stroke="#79edff" stroke-width="2.5" d="M809 236h97m-68 5h43m-58 5h32m9 0h24m-45 6h36m-27 6h17m-29 7h28m-14 12h11m62-39h21m-12 10h10m80-9h23m-19 7h12m-370-9h34m-21 8h15"/>
     </g>
     <rect width="1080" height="288" fill="url(#night)"/>
 
@@ -76,6 +106,7 @@
     <g fill="none" stroke="#50e5ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
       <path d="m68 66-10 9 10 9m20-18 10 9-10 9m-6-22-8 26"/>
       <path d="M116 75h58" stroke-width="2" opacity=".6"/>
+      <path class="signal" d="M116 75h58" stroke="#cbfaff" stroke-dasharray="12 76" stroke-dashoffset="14"/>
     </g>
     <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
       <text x="55" y="155" font-size="58" font-weight="700" letter-spacing="-1.8" fill="#f6fbff">Ebrahim Zaki Elbadry<tspan fill="#50e5ff">.</tspan></text>
