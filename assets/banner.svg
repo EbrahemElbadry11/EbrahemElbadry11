@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Ebrahim Zaki Elbadry — Full-Stack .NET Developer</title>
+  <desc id="bannerDesc">Dark navy banner with the name Ebrahim Zaki Elbadry, the title Full-Stack .NET Developer, a tagline about clean architecture, REST APIs and AI-powered applications, technology pills and a terminal card.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060B16"/>
+      <stop offset="0.55" stop-color="#0E1A31"/>
+      <stop offset="1" stop-color="#1F3864"/>
+    </linearGradient>
+
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.55" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+
+    <linearGradient id="accentBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+
+    <linearGradient id="cardStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#3B82F6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#1E3A5F" stop-opacity="0.6"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#7DD3FC" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+
+    <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+
+    <style>
+      .pulse-a { animation: pulseA 7s ease-in-out infinite; }
+      .pulse-b { animation: pulseB 9s ease-in-out infinite; }
+      .cursor { animation: blink 1.2s steps(1) infinite; }
+      @keyframes pulseA {
+        0%, 100% { opacity: 0.6; }
+        50% { opacity: 1; }
+      }
+      @keyframes pulseB {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.55; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <circle class="pulse-a" cx="1070" cy="18" r="250" fill="url(#glowCyan)"/>
+  <circle class="pulse-b" cx="150" cy="300" r="270" fill="url(#glowBlue)"/>
+
+  <!-- Decorative rings -->
+  <circle cx="1140" cy="30" r="86" fill="none" stroke="#22D3EE" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="1140" cy="30" r="140" fill="none" stroke="#22D3EE" stroke-opacity="0.07" stroke-width="1"/>
+
+  <!-- Frame accents -->
+  <rect width="1200" height="4" fill="url(#topBar)"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" fill="none" stroke="#1E3A5F" stroke-opacity="0.8" stroke-width="1"/>
+
+  <!-- Left: identity -->
+  <rect x="64" y="80" width="5" height="84" rx="2.5" fill="url(#accentBar)"/>
+
+  <text x="94" y="112" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="44" font-weight="800" fill="#F8FAFC" letter-spacing="1.5">EBRAHIM ZAKI ELBADRY</text>
+
+  <text x="96" y="153" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="19" font-weight="700" fill="#22D3EE" letter-spacing="4.2">FULL-STACK .NET DEVELOPER</text>
+
+  <text x="96" y="184" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="15" fill="#94A3B8">Clean Architecture · REST APIs · AI-Powered Applications</text>
+
+  <!-- Technology pills -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="12" font-weight="600" fill="#E2E8F0" text-anchor="middle">
+    <rect x="96" y="202" width="118" height="28" rx="14" fill="#0C1A2E" fill-opacity="0.9" stroke="#22D3EE" stroke-opacity="0.45"/>
+    <text x="155" y="220.5">ASP.NET Core</text>
+
+    <rect x="222" y="202" width="80" height="28" rx="14" fill="#0C1A2E" fill-opacity="0.9" stroke="#29476E"/>
+    <text x="262" y="220.5">Angular</text>
+
+    <rect x="310" y="202" width="102" height="28" rx="14" fill="#0C1A2E" fill-opacity="0.9" stroke="#29476E"/>
+    <text x="361" y="220.5">SQL Server</text>
+
+    <rect x="420" y="202" width="82" height="28" rx="14" fill="#0C1A2E" fill-opacity="0.9" stroke="#29476E"/>
+    <text x="461" y="220.5">SignalR</text>
+
+    <rect x="510" y="202" width="84" height="28" rx="14" fill="#0C1A2E" fill-opacity="0.9" stroke="#29476E"/>
+    <text x="552" y="220.5">AI · RAG</text>
+  </g>
+
+  <!-- Right: terminal card -->
+  <rect x="710" y="58" width="432" height="188" rx="20" fill="#22D3EE" opacity="0.07" filter="url(#softBlur)"/>
+  <rect x="716" y="64" width="420" height="176" rx="16" fill="#081120" fill-opacity="0.94" stroke="url(#cardStroke)" stroke-width="1.25"/>
+
+  <!-- Terminal header -->
+  <circle cx="739" cy="85" r="4.5" fill="#F87171" fill-opacity="0.9"/>
+  <circle cx="757" cy="85" r="4.5" fill="#FBBF24" fill-opacity="0.9"/>
+  <circle cx="775" cy="85" r="4.5" fill="#34D399" fill-opacity="0.9"/>
+  <text x="793" y="89" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#64748B">ebrahim@dev — ~/profile</text>
+  <line x1="736" y1="102" x2="1116" y2="102" stroke="#1E3A5F" stroke-width="1"/>
+
+  <!-- Terminal content -->
+  <g font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="13">
+    <text x="740" y="128" fill="#22D3EE">$</text>
+    <text x="758" y="128" fill="#E2E8F0">dotnet build</text>
+
+    <text x="740" y="152" fill="#34D399">✔ Build succeeded <tspan fill="#64748B">· 0 warnings</tspan></text>
+
+    <text x="740" y="178" fill="#64748B">stack</text>
+    <text x="794" y="178" fill="#CBD5E1">ASP.NET Core · Angular · SQL Server</text>
+
+    <text x="740" y="202" fill="#64748B">ai</text>
+    <text x="794" y="202" fill="#CBD5E1">Semantic Kernel · RAG · GPT-4o Vision</text>
+    <rect class="cursor" x="1092" y="191" width="8" height="14" rx="1.5" fill="#22D3EE"/>
+  </g>
+</svg>
