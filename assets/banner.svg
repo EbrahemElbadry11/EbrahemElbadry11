@@ -1,132 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="bannerTitle bannerDesc">
-  <title id="bannerTitle">Ebrahim Zaki Elbadry — Full-Stack .NET Developer</title>
-  <desc id="bannerDesc">Dark navy banner with the name Ebrahim Zaki Elbadry, the title Full-Stack .NET Developer, a tagline about clean architecture, REST APIs and AI-powered applications, technology pills and a terminal card.</desc>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="288" viewBox="0 0 1080 288" role="img" aria-labelledby="title desc">
+  <title id="title">Ebrahim Zaki Elbadry — Full-Stack .NET Developer</title>
+  <desc id="desc">Cairo Tower and the city lights reflected in the Nile under a blue moon.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#060B16"/>
-      <stop offset="0.55" stop-color="#0E1A31"/>
-      <stop offset="1" stop-color="#1F3864"/>
-    </linearGradient>
-
-    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22D3EE"/>
-      <stop offset="0.55" stop-color="#3B82F6"/>
-      <stop offset="1" stop-color="#7C3AED"/>
-    </linearGradient>
-
-    <linearGradient id="accentBar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#22D3EE"/>
-      <stop offset="1" stop-color="#3B82F6"/>
-    </linearGradient>
-
-    <linearGradient id="cardStroke" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.55"/>
-      <stop offset="0.5" stop-color="#3B82F6" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#1E3A5F" stop-opacity="0.6"/>
-    </linearGradient>
-
-    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    <clipPath id="frame"><rect width="1080" height="288" rx="22"/></clipPath>
+    <radialGradient id="sky" cx="81%" cy="73%" r="65%" gradientTransform="translate(0 -0.73) scale(1 2)">
+      <stop stop-color="#49dcf5"/>
+      <stop offset=".21" stop-color="#147ace"/>
+      <stop offset=".48" stop-color="#11396c"/>
+      <stop offset="1" stop-color="#07152c"/>
     </radialGradient>
-
-    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
-    </radialGradient>
-
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#7DD3FC" stroke-opacity="0.07" stroke-width="1"/>
+    <linearGradient id="moon" x2="0" y2="1">
+      <stop stop-color="#eaffff"/>
+      <stop offset="1" stop-color="#52e1fa"/>
+    </linearGradient>
+    <linearGradient id="night">
+      <stop offset=".3" stop-color="#07152c"/>
+      <stop offset=".69" stop-color="#07152c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="river" x2="0" y2="1">
+      <stop stop-color="#14528b"/>
+      <stop offset="1" stop-color="#071933"/>
+    </linearGradient>
+    <pattern id="lattice" width="8" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 8 4 0 8 8 4 16Z" fill="none" stroke="#48cbf4" stroke-width="1.2"/>
     </pattern>
-
-    <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="16"/>
-    </filter>
-
+    <pattern id="windows" width="15" height="18" patternUnits="userSpaceOnUse" fill="#69daff">
+      <path d="M1 2h3v2H1zM6 2h3v2H6zM6 8h3v2H6zM11 14h3v2h-3z"/>
+    </pattern>
     <style>
-      .pulse-a { animation: pulseA 7s ease-in-out infinite; }
-      .pulse-b { animation: pulseB 9s ease-in-out infinite; }
-      .cursor { animation: blink 1.2s steps(1) infinite; }
-      @keyframes pulseA {
-        0%, 100% { opacity: 0.6; }
-        50% { opacity: 1; }
-      }
-      @keyframes pulseB {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0.55; }
-      }
-      @keyframes blink {
-        0%, 49% { opacity: 1; }
-        50%, 100% { opacity: 0; }
+      @media (prefers-reduced-motion: no-preference) {
+        .sparkle { animation: shimmer 5s ease-in-out infinite alternate; }
+        @keyframes shimmer { from { opacity: .35; } to { opacity: 1; } }
       }
     </style>
   </defs>
 
-  <!-- Background -->
-  <rect width="1200" height="300" fill="url(#bg)"/>
-  <rect width="1200" height="300" fill="url(#grid)"/>
-  <circle class="pulse-a" cx="1070" cy="18" r="250" fill="url(#glowCyan)"/>
-  <circle class="pulse-b" cx="150" cy="300" r="270" fill="url(#glowBlue)"/>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="288" fill="url(#sky)"/>
+    <g fill="#91eeff">
+      <circle cx="859" cy="132" r="118" opacity=".05"/>
+      <circle cx="859" cy="132" r="94" opacity=".1"/>
+      <circle cx="859" cy="132" r="71" fill="url(#moon)"/>
+    </g>
+    <g stroke="#b4f6ff" stroke-linecap="round">
+      <path d="M562 49h.1M631 78h.1M696 25h.1M736 124h.1M779 70h.1M856 25h.1M964 48h.1M1030 94h.1M1056 25h.1" stroke-width="2.4" opacity=".7"/>
+      <path class="sparkle" d="M673 93h9m-4.5-4.5v9M745 47h6m-3-3v6M974 98h7m-3.5-3.5v7M1011 30h9m-4.5-4.5v9" stroke-width="1.6"/>
+      <path d="M717 156h114m-74-7h35m120-33h126m-80-6h38" opacity=".4" stroke-width="2"/>
+    </g>
 
-  <!-- Decorative rings -->
-  <circle cx="1140" cy="30" r="86" fill="none" stroke="#22D3EE" stroke-opacity="0.16" stroke-width="1.5"/>
-  <circle cx="1140" cy="30" r="140" fill="none" stroke="#22D3EE" stroke-opacity="0.07" stroke-width="1"/>
+    <!-- The far bank, Cairo Tower and its illuminated diamond lattice. -->
+    <path fill="#1664a2" d="M503 230v-25h142v-30h30v27h19v-18h20v15h23v-30h18v23h17v-31h16v21h14v-12h9v-18h9v18h8v26h17v-14h15v-9h23v18h59v-40h17v27h19v-10h26v21h76v41Z"/>
+    <g fill="#082449">
+      <path d="M904 232Q921 125 899 75H941Q919 125 936 232Z"/>
+      <path d="M904 232Q921 125 899 75H941Q919 125 936 232Z" fill="url(#lattice)"/>
+      <path d="M899 75v-6h6v-9h7v-6h16v6h7v9h6v6Z"/>
+      <path d="M920 55V25M899 75h42m-38-7h34m-30-7h26" stroke="#91f4ff" stroke-width="2"/>
+      <circle cx="920" cy="25" r="2.5" fill="#fff"/>
+    </g>
+    <path fill="#0a3969" d="M562 230v-48h60v20h22v-37h14v-12h29v47h21v-27h22v26h22v-12h27v19h54v-20h7a22 22 0 0 1 44 0h10v44Zm297-64 3-19 3 19Zm-39 42v-48h-2l5-25 5 25h-2v48Zm78 0v-48h-2l5-25 5 25h-2v48Z"/>
+    <path fill="#081d3d" d="M570 232v-18h111v-31h25v31h24v-9h20v-61h28v68h27v-17h23v24h48v-13h16v13h43v-35h14v-44h31v56h14v-40h25v38h13v-76h35v72h13v42Z"/>
+    <path fill="url(#windows)" opacity=".7" d="M685 187h18v24h-18zM754 148h20v58h-20zM951 145h24v60h-24zM997 159h18v49h-18zM1036 123h27v86h-27z"/>
 
-  <!-- Frame accents -->
-  <rect width="1200" height="4" fill="url(#topBar)"/>
-  <rect x="0.5" y="0.5" width="1199" height="299" fill="none" stroke="#1E3A5F" stroke-opacity="0.8" stroke-width="1"/>
+    <!-- Bridge lights and broken reflections on the Nile. -->
+    <path fill="#06162e" d="M410 214h670v19h-92q-38-23-76 0h-14q-38-23-76 0h-14q-38-23-76 0h-14q-38-23-76 0H410Z"/>
+    <path d="M548 214h532" stroke="#52c5ff" stroke-width="2"/>
+    <path d="M558 211h522" stroke="#d5faff" stroke-width="3" stroke-dasharray="2 18" stroke-linecap="round"/>
+    <path fill="url(#river)" d="M0 233h1080v55H0z"/>
+    <g fill="none" stroke-linecap="round">
+      <path stroke="#268ade" stroke-width="3" d="M587 245h81m18-6h43m22 8h95m-132 19h57m15-10h29m22 16h105m-44-30h80m-32 13h71m-32 17h46m-5-31h54"/>
+      <path class="sparkle" stroke="#79edff" stroke-width="2.5" d="M809 236h97m-68 5h43m-58 5h32m9 0h24m-45 6h36m-27 6h17m-29 7h28m-14 12h11m62-39h21m-12 10h10m80-9h23m-19 7h12m-370-9h34m-21 8h15"/>
+    </g>
+    <rect width="1080" height="288" fill="url(#night)"/>
 
-  <!-- Left: identity -->
-  <rect x="64" y="80" width="5" height="84" rx="2.5" fill="url(#accentBar)"/>
-
-  <text x="94" y="112" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="44" font-weight="800" fill="#F8FAFC" letter-spacing="1.5">EBRAHIM ZAKI ELBADRY</text>
-
-  <text x="96" y="153" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="19" font-weight="700" fill="#22D3EE" letter-spacing="4.2">FULL-STACK .NET DEVELOPER</text>
-
-  <text x="96" y="184" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="15" fill="#94A3B8">Clean Architecture · REST APIs · AI-Powered Applications</text>
-
-  <!-- Technology pills -->
-  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="12" font-weight="600" fill="#E2E8F0" text-anchor="middle">
-    <rect x="96" y="202" width="118" height="28" rx="14" fill="#0C1A2E" fill-opacity="0.9" stroke="#22D3EE" stroke-opacity="0.45"/>
-    <text x="155" y="220.5">ASP.NET Core</text>
-
-    <rect x="222" y="202" width="80" height="28" rx="14" fill="#0C1A2E" fill-opacity="0.9" stroke="#29476E"/>
-    <text x="262" y="220.5">Angular</text>
-
-    <rect x="310" y="202" width="102" height="28" rx="14" fill="#0C1A2E" fill-opacity="0.9" stroke="#29476E"/>
-    <text x="361" y="220.5">SQL Server</text>
-
-    <rect x="420" y="202" width="82" height="28" rx="14" fill="#0C1A2E" fill-opacity="0.9" stroke="#29476E"/>
-    <text x="461" y="220.5">SignalR</text>
-
-    <rect x="510" y="202" width="84" height="28" rx="14" fill="#0C1A2E" fill-opacity="0.9" stroke="#29476E"/>
-    <text x="552" y="220.5">AI · RAG</text>
-  </g>
-
-  <!-- Right: terminal card -->
-  <rect x="710" y="58" width="432" height="188" rx="20" fill="#22D3EE" opacity="0.07" filter="url(#softBlur)"/>
-  <rect x="716" y="64" width="420" height="176" rx="16" fill="#081120" fill-opacity="0.94" stroke="url(#cardStroke)" stroke-width="1.25"/>
-
-  <!-- Terminal header -->
-  <circle cx="739" cy="85" r="4.5" fill="#F87171" fill-opacity="0.9"/>
-  <circle cx="757" cy="85" r="4.5" fill="#FBBF24" fill-opacity="0.9"/>
-  <circle cx="775" cy="85" r="4.5" fill="#34D399" fill-opacity="0.9"/>
-  <text x="793" y="89" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#64748B">ebrahim@dev — ~/profile</text>
-  <line x1="736" y1="102" x2="1116" y2="102" stroke="#1E3A5F" stroke-width="1"/>
-
-  <!-- Terminal content -->
-  <g font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="13">
-    <text x="740" y="128" fill="#22D3EE">$</text>
-    <text x="758" y="128" fill="#E2E8F0">dotnet build</text>
-
-    <text x="740" y="152" fill="#34D399">✔ Build succeeded <tspan fill="#64748B">· 0 warnings</tspan></text>
-
-    <text x="740" y="178" fill="#64748B">stack</text>
-    <text x="794" y="178" fill="#CBD5E1">ASP.NET Core · Angular · SQL Server</text>
-
-    <text x="740" y="202" fill="#64748B">ai</text>
-    <text x="794" y="202" fill="#CBD5E1">Semantic Kernel · RAG · GPT-4o Vision</text>
-    <rect class="cursor" x="1092" y="191" width="8" height="14" rx="1.5" fill="#22D3EE"/>
+    <!-- Identity -->
+    <g fill="none" stroke="#50e5ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
+      <path d="m68 66-10 9 10 9m20-18 10 9-10 9m-6-22-8 26"/>
+      <path d="M116 75h58" stroke-width="2" opacity=".6"/>
+    </g>
+    <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+      <text x="55" y="155" font-size="58" font-weight="700" letter-spacing="-1.8" fill="#f6fbff">Ebrahim Zaki Elbadry<tspan fill="#50e5ff">.</tspan></text>
+      <text x="58" y="211" font-size="34" font-weight="500" fill="#71e9ff">Full-Stack .NET Developer</text>
+    </g>
   </g>
 </svg>
