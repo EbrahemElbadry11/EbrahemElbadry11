@@ -10,11 +10,15 @@
 
 ## About Me
 
-I’m **Ebrahim**, a full-stack .NET developer based in **Cairo, Egypt**. I design APIs with **ASP.NET Core** and build **Angular** interfaces, including right-to-left layouts for Arabic speakers.
+<img align="right" src="assets/workspace.svg" width="31%" alt="" />
 
-I like finding small ways to save people time. I’ve used **OCR** to read serial numbers from photos instead of asking people to type them, and **SignalR** to show live updates without a page refresh.
+I’m **Ebrahim**, a full-stack developer in **Cairo, Egypt**. I build **ASP.NET Core** APIs and **Angular** interfaces with right-to-left support for Arabic.
 
-> **Current focus:** I’m exploring how AI assistants can use **Semantic Kernel** and **RAG** to turn technical guides into step-by-step answers.
+<img src="assets/icons/bolt.svg" width="20" align="texttop" alt="" /> **Real-time apps** · I build live chat and notifications with SignalR.
+
+<img src="assets/icons/scan.svg" width="20" align="texttop" alt="" /> **Automation** · I use OCR to read serial numbers from photos.
+
+<img src="assets/icons/spark.svg" width="20" align="texttop" alt="" /> **Now exploring** · AI assistants that use repair manuals to guide people through a fix, one step at a time.<br clear="right" />
 
 ## Tech Stack
 

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 284" width="340" height="284">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#12376d"/>
+      <stop offset="1" stop-color="#098bd6"/>
+    </linearGradient>
+    <linearGradient id="metal" x2=".25" y2="1">
+      <stop stop-color="#80e8ff"/>
+      <stop offset="1" stop-color="#4385de"/>
+    </linearGradient>
+    <linearGradient id="screen" x2="1" y2="1">
+      <stop stop-color="#122e5a"/>
+      <stop offset="1" stop-color="#07152c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Night sky -->
+  <circle cx="168" cy="138" r="118" fill="url(#sky)"/>
+  <path d="M38 139a130 130 0 0 1 260 0" fill="none" stroke="#269ee9" stroke-width="1.5" stroke-dasharray="2 8"/>
+  <g fill="#71e9ff">
+    <path d="m76 47 3 9 9 3-9 3-3 9-3-9-9-3 9-3zm216 54 2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
+    <circle cx="134" cy="42" r="2.5"/><circle cx="191" cy="55" r="2"/><circle cx="60" cy="96" r="2.5"/>
+  </g>
+  <ellipse cx="170" cy="233" rx="159" ry="23" fill="#0c2446"/>
+
+  <!-- Laptop and editor -->
+  <rect x="72" y="70" width="196" height="138" rx="11" fill="#07152c" stroke="url(#metal)" stroke-width="3"/>
+  <rect x="81" y="80" width="178" height="117" rx="4" fill="url(#screen)"/>
+  <circle cx="92" cy="90" r="3" fill="#ff929a"/>
+  <circle cx="102" cy="90" r="3" fill="#ffd586"/>
+  <circle cx="112" cy="90" r="3" fill="#59e5cf"/>
+  <path d="M81 100h178M104 100v97" stroke="#255486"/>
+  <g fill="none" stroke-linecap="round" stroke-width="5">
+    <path d="M92 114v65" stroke="#3974af" stroke-dasharray="2 11"/>
+    <path d="M117 114h28m-14 13h17m-3 26h36m-64 26h17" stroke="#52e1fa"/>
+    <path d="M155 114h30m-40 26h23m-37 26h15" stroke="#a497ff"/>
+    <path d="M158 127h55m-35 13h33m-19 13h35" stroke="#4f97ee"/>
+    <path d="M156 166h25" stroke="#ffcc83"/>
+  </g>
+  <path d="M48 229h244q0 10-12 10H60q-12 0-12-10" fill="#23529c"/>
+  <path d="M73 206h194l25 23H48Z" fill="url(#metal)"/>
+  <path d="M87 210h166l8 8H79Zm62 11h42l3 5h-48Z" fill="#194273"/>
+
+  <!-- Desk plant and coffee -->
+  <path d="M47 189Q47 144 18 135q-3 32 29 54" fill="#08a89d"/>
+  <path d="M47 189q34-15 30-47-32 6-30 47" fill="#50e5cc"/>
+  <path d="M47 183q-19-47 6-68 20 28-6 68" fill="#20cab5"/>
+  <path d="M23 182h49l-7 41q-18 6-35 0Z" fill="url(#metal)"/>
+  <rect x="20" y="178" width="55" height="9" rx="3" fill="#adf0ff"/>
+  <path d="M302 184q22-5 20 9t-20 13" fill="none" stroke="#5db8ef" stroke-width="6"/>
+  <path d="M266 176h42l-3 41q-18 8-36 0Z" fill="url(#metal)"/>
+  <ellipse cx="287" cy="176" rx="20" ry="5" fill="#162448" stroke="#aceeff" stroke-width="3"/>
+  <path d="M282 160c6-10-10-12-2-24m14 23c6-8-7-10 0-18" fill="none" stroke="#71d8ff" stroke-linecap="round" stroke-width="3.5"/>
+
+  <g transform="rotate(9 252 66)">
+    <rect x="215" y="38" width="74" height="56" rx="13" fill="#0b2751" stroke="#51d8ff" stroke-width="3"/>
+    <path d="m238 57-10 9 10 9m28-18 10 9-10 9M256 52l-8 28" fill="none" stroke="#71e9ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
